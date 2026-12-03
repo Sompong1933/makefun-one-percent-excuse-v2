@@ -1,0 +1,1 @@
+{"description":"The excuse a laptop gives as it dies at one percent battery. Entry for make.fun's \"The One Percent Excuse\" bounty.","engines":{"node":">=22"},"license":"MIT","name":"makefun-one-percent-excuse","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
